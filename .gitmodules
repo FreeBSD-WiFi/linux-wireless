@@ -1,0 +1,4 @@
+[submodule "drivers"]
+	path = drivers
+	url = git@github.com:FreeBSD-WiFi/linux-wireless-drivers.git
+	branch = main
